@@ -233,7 +233,7 @@ curl -X POST ".../emulator/{id}/measure"
 
 ```bash
 # Clone repository
-git clone https://github.com/The-AI-Cowboys-Projects/ACCL_NEW.git
+git clone https://github.com/Core-Creates/ACCL_Q.git
 cd ACCL_NEW
 
 # Create virtual environment
@@ -416,7 +416,7 @@ Apache License 2.0
 
 ## Authors
 
-**The AI Cowboys Projects**
+**Core-Creates**
 
 - Quantum Computing Research Division
 - February 2026
