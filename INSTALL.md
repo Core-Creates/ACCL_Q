@@ -3,7 +3,7 @@
 ## ACCL-Q Python Driver (Quick Start)
 
 ```sh
-git clone https://github.com/The-AI-Cowboys-Projects/ACCL_NEW.git
+git clone https://github.com/Core-Creates/ACCL_Q.git
 cd ACCL_NEW
 
 # Install Python dependencies

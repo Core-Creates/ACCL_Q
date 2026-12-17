@@ -10,7 +10,7 @@ readme = "README.md"
 license = {text = "Apache-2.0"}
 requires-python = ">=3.11"
 authors = [
-    {name = "The AI Cowboys Projects", email = "ai-cowboys@example.com"},
+    {name = "Core-Creates"},
 ]
 keywords = ["quantum", "fpga", "collective-communication", "qec", "accl"]
 classifiers = [
@@ -40,8 +40,8 @@ dev = [
 all = ["accl-quantum[server,dev]"]
 
 [project.urls]
-Homepage = "https://github.com/The-AI-Cowboys-Projects/ACCL_NEW"
-Repository = "https://github.com/The-AI-Cowboys-Projects/ACCL_NEW"
+Homepage = "https://github.com/Core-Creates/ACCL_Q"
+Repository = "https://github.com/Core-Creates/ACCL_Q"
 
 [tool.setuptools.packages.find]
 where = ["driver/python"]
